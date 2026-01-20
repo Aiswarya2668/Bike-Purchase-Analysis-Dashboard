@@ -113,6 +113,9 @@ The dashboard provides an **interactive visual analysis** of bike purchase behav
 
 #### Dashboard Features
 
+<img width="962" height="552" alt="image" src="https://github.com/user-attachments/assets/fee776a4-396b-431a-9c76-7c7543629583" />
+
+
 1. **Column Chart: Average Income by Gender and Bike Purchase**
    - Visualizes the **average income** of customers who purchased vs. did not purchase bikes.
    - Allows quick comparison between **male and female customers**.
